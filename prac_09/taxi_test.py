@@ -1,4 +1,4 @@
-"""Test program for the Taxi class."""
+"""Test program for the Taxi class"""
 
 from prac_09.taxi import Taxi
 

@@ -1,4 +1,4 @@
-"""CP1404/CP5632 Practical - UnreliableCar class."""
+"""CP1404/CP5632 Practical - UnreliableCar class"""
 
 import random
 from prac_09.car import Car

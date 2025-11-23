@@ -1,5 +1,5 @@
 class Car:
-    """A simple Car class."""
+    """A simple Car class"""
 
     def __init__(self, name, fuel):
         """Initialise a Car instance."""

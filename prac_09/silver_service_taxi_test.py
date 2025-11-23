@@ -1,4 +1,4 @@
-"""Test SilverServiceTaxi functionality."""
+"""Test SilverServiceTaxi functionality"""
 
 from prac_09.silver_service_taxi import SilverServiceTaxi
 

@@ -1,4 +1,4 @@
-"""Band class for CP1404 - demonstrating association (Band has Musicians)."""
+"""Band class for CP1404 - demonstrating association (Band has Musicians)"""
 
 
 class Band:
